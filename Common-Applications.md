@@ -1,0 +1,14 @@
+Common applications mainly for Gnome Desktop Environment.
+
+* Video Player: gnome-mplayer, gnome-mpv
+* Audio Player: audacious
+* Image Viewer: eog
+* Document Viewer: evince
+* Office: wps-office
+* Text Editor: sublime-text-dev-imfix2
+* File Manager: nautilus
+* Screenshot: gnome-screenshot
+* Archive Manager: file-roller, unzip-iconv
+* MTP (required to manage Android devices' storage): gvfs-mtp
+* Sound Manager: alsa-utils, gnome-alsamixer
+* Gtk theme: numix-circle-icon-theme-git, numix-themes-git
