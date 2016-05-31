@@ -1,0 +1,3 @@
+To use these extensitions, just open their links in browser and click the toggle button.
+
+* [AlternateTab](https://extensions.gnome.org/extension/15/alternatetab/)
