@@ -1,4 +1,4 @@
-Common applications mainly for Gnome Desktop Environment.
+Recommended applications, mainly for Gnome Desktop Environment.
 
 * Video Player: gnome-mplayer, gnome-mpv
 * Audio Player: audacious
