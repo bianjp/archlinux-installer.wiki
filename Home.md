@@ -1,4 +1,5 @@
 # Arch Linux Knowledges
 
-* [[Common applications|common-applications]]
+* [[Recommended applications|common-applications]]
 * [[Solutions to common problems|common-problems]]
+* [[Recommended Gnome Shell Extensitions|recommended-gnome-shell-extensions]]
