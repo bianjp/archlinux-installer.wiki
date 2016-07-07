@@ -5,6 +5,7 @@ Recommended applications, mainly for Gnome Desktop Environment.
 * Image Viewer: eog
 * Document Viewer: evince
 * Office: wps-office
+* Input Method: fcitx-sogoupinyin
 * Text Editor: sublime-text-dev-imfix2
 * File Manager: nautilus
 * Screenshot: gnome-screenshot
