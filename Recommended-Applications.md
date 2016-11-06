@@ -1,6 +1,6 @@
 Recommended applications, mainly for Gnome Desktop Environment.
 
-* Video Player: gnome-mplayer, gnome-mpv
+* Video Player: bomi-git, gnome-mplayer, gnome-mpv
 * Audio Player: audacious
 * Image Viewer: eog
 * Document Viewer: evince
