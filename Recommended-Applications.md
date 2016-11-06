@@ -13,3 +13,4 @@ Recommended applications, mainly for Gnome Desktop Environment.
 * MTP (required to manage Android devices' storage): gvfs-mtp
 * Sound Manager: alsa-utils, gnome-alsamixer
 * Gtk theme: numix-circle-icon-theme-git, numix-themes-git
+* RDP client: Remmina + freerdp
