@@ -3,5 +3,5 @@ To use these extensitions, just open their links in browser and click the toggle
 * [AlternateTab](https://extensions.gnome.org/extension/15/alternatetab/)
 * [Touchpad Indicator](https://extensions.gnome.org/extension/131/touchpad-indicator/)
 * [Clipboard Indicator](https://extensions.gnome.org/extension/779/clipboard-indicator/)
-* [NetSpeed](https://extensions.gnome.org/extension/104/netspeed/)
 * [Simple net speed](https://extensions.gnome.org/extension/1085/simple-net-speed/)
+* [(K)StatusNotifierItem/AppIndicator Support](https://extensions.gnome.org/extension/615/appindicator-support/)
