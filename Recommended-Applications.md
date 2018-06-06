@@ -8,9 +8,9 @@ Recommended applications, mainly for Gnome Desktop Environment.
 * Input Method: fcitx-sogoupinyin
 * Text Editor: sublime-text-dev-imfix2
 * File Manager: nautilus
-* Screenshot: gnome-screenshot
+* Screenshot: gnome-screenshot, deepin-screenshot, flameshot
 * Archive Manager: file-roller, unzip-iconv
 * MTP (required to manage Android devices' storage): gvfs-mtp
 * Sound Manager: alsa-utils, gnome-alsamixer
-* Gtk theme: numix-circle-icon-theme-git, numix-themes-git
+* Gtk theme: numix-gtk-theme, numix-circle-icon-theme-git
 * RDP client: Remmina + freerdp
