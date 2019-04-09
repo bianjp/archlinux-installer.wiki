@@ -6,7 +6,7 @@ Recommended applications, mainly for Gnome Desktop Environment.
 * Document Viewer: evince
 * Office: wps-office
 * Input Method: fcitx-sogoupinyin
-* Text Editor: sublime-text-dev-imfix2
+* Text Editor: sublime-text
 * File Manager: nautilus
 * Screenshot: gnome-screenshot, deepin-screenshot, flameshot
 * Archive Manager: file-roller, unzip-iconv
@@ -14,3 +14,4 @@ Recommended applications, mainly for Gnome Desktop Environment.
 * Sound Manager: alsa-utils, gnome-alsamixer
 * Gtk theme: numix-gtk-theme, numix-circle-icon-theme-git
 * RDP client: Remmina + freerdp
+* IRC: fractal
