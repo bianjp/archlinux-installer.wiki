@@ -5,3 +5,4 @@ To use these extensitions, just open their links in browser and click the toggle
 * [Clipboard Indicator](https://extensions.gnome.org/extension/779/clipboard-indicator/)
 * [Simple net speed](https://extensions.gnome.org/extension/1085/simple-net-speed/)
 * [(K)StatusNotifierItem/AppIndicator Support](https://extensions.gnome.org/extension/615/appindicator-support/)
+* [system-monitor](https://extensions.gnome.org/extension/120/system-monitor/)
